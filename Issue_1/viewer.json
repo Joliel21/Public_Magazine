@@ -1,0 +1,24 @@
+{
+  "issueTitle": "LUXE Magazine - Winter 2026",
+  "coverImageUrl": "https://breathtakingawareness.com/wp-content/uploads/2025/12/magazine-cover.png",
+  "totalPages": 4,
+  "pages": [
+    {
+      "pageNumber": 1,
+      "imageUrl": "https://breathtakingawareness.com/wp-content/uploads/2025/11/PHeeling_PHabulous.png"
+    },
+    {
+      "pageNumber": 2,
+      "imageUrl": "https://breathtakingawareness.com/wp-content/uploads/2025/08/orange-and-white-icon-with-the-word-news.png"
+    },
+    {
+      "pageNumber": 3,
+      "imageUrl": "https://breathtakingawareness.com/wp-content/uploads/2025/08/orange-and-white-icon-with-the-word-news.png"
+    },
+    {
+      "pageNumber": 4,
+      "imageUrl": "https://breathtakingawareness.com/wp-content/uploads/2025/05/IMG_0014.jpg"
+    }
+  ],
+  "toc": []
+}
